@@ -1,6 +1,6 @@
 # TRD-MOEA
 
-Reference Python implementation of **TRD-MOEA** (*Tail-Risk Decomposition Multi-Objective Evolutionary Algorithm*) together with the **19 synthetic robust multi-objective benchmark functions** (`TP1`–`TP9`, `ZDT1`–`ZDT4`, `ZDT6`, `DTLZ1`–`DTLZ4`, `DTLZ7`) under bounded decision-variable uncertainty.
+Python implementation of **TRD-MOEA** (*Tail-Risk Decomposition Multi-Objective Evolutionary Algorithm*) together with the **19 synthetic robust multi-objective benchmark functions** (`TP1`–`TP9`, `ZDT1`–`ZDT4`, `ZDT6`, `DTLZ1`–`DTLZ4`, `DTLZ7`) under bounded decision-variable uncertainty.
 
 ## Overview
 
